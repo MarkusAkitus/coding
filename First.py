@@ -24,3 +24,12 @@ print("El", "meu", "nom", "es", "Monty", "Python", sep="-") #sep="-" makes a das
 
 print("El", "meu", "nom", "es", sep="_", end="*") #sep="_" makes an underscore between the arguments and end="*" makes an asterisk at the end of the line
 print("Marc", "Llorens", sep="*", end="*\n") #sep="*" makes an asterisk between the arguments and end="*\n" makes an asterisk at the end of the line
+
+print("    *")
+print("   * *")
+print("  *   *")
+print(" *     *")
+print("***   ***")
+print("  *   *")
+print("  *   *")
+print("  *****")
