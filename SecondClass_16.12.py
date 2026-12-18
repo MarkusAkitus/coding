@@ -13,11 +13,11 @@ print(6.626E-34) #Plank's constant (6.626 * 10^-34)
 
 print('I\'m learning Python') #I'm learning Python
 print("I'm learning Python") #I'm learning Python
-print('"Estic"\n""aprenent""\n"""Python"""') # "Estic" \n ""aprenent"" \n """Python"""
+print('"I\'m"\n""learning""\n"""Python"""') # "I'm" \n ""learning"" \n """Python"""
 
 print(2+2) #4
 #print("2+2=", 2+2) #2+2= 4
-print("El resultat de 2+2 és: " + str(2+2)) #El resultat de 2+2 és: 4
+print("The result of 2+2 is: " + str(2+2)) #The result of 2+2 is: 4
 print(2-2) #0
 print(2*2) #4
 print(2*2.) #4.0
@@ -32,11 +32,11 @@ print(2**2) #2^2=4 (Potència)
 
 #Calculator
 print()
-print("Calculadora:")
-print("El resultat de 16+07 és: ", 16+7)
-print("El resultat de 16-07 és: ", 16-7)
-print("El resultat de 16*07 és: ", 16*7)
-print("El resultat de 16/07 és: ", 16/7)
-print("El resultat de 16//07 és: ", 16//7)
-print("El resultat de 16%07 és: ", 16%7)
-print("El resultat de 16**07 és: ", 16**7)
+print("Calculator:")
+print("The result of 16+07 is: ", 16+7)
+print("The result of 16-07 is: ", 16-7)
+print("The result of 16*07 is: ", 16*7)
+print("The result of 16/07 is: ", 16/7)
+print("The result of 16//07 is: ", 16//7)
+print("The result of 16%07 is: ", 16%7)
+print("The result of 16**07 is: ", 16**7)

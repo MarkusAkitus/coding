@@ -11,23 +11,23 @@ b = 4
 c = (a**2 + b**2) ** 0.5
 print("c =", c)
 
-#Pomes
+#Apples
 marc = 3
 ash = 5
 mi = 6
 print(marc, ash, mi, sep=", ")
-total_pomes = marc + ash + mi
-print("Nombre total de pomes:", total_pomes)
+total_apples = marc + ash + mi
+print("Total number of apples:", total_apples)
 
 x = x * 2
 sheep = sheep + 1
 x *= 2 #Same as x = x * 2
 sheep += 1 #Same as sheep = sheep + 1
 
-#Conversor milles to kilometers
+#Conversor miles to kilometers
 kilometers = 12.25
 miles = 7.38
 miles_to_kilometers = miles * 1.609344
 kilometers_to_miles = kilometers / 1.609344
-print(miles, "milles són", round(miles_to_kilometers, 2), "kilometres") #round() rounds the number to the nearest integer or to the specified number of decimal places
-print(kilometers, "kilometres són", round(kilometers_to_miles, 2), "milles")
+print(miles, "miles are equal to", round(miles_to_kilometers, 2), "kilometers") #round() rounds the number to the nearest integer or to the specified number of decimal places
+print(kilometers, "kilometers are equal to", round(kilometers_to_miles, 2), "miles")
